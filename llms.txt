@@ -1,5 +1,5 @@
 # CheckNumber Instagram Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber Instagram Number Checker API processes uploaded files asynchronously. This guide covers Number Checker, Email Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [instagram](https://docs.checknumber.ai/instagram-bulk-number-checker)

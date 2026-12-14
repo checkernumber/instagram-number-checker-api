@@ -1,6 +1,6 @@
 # Instagram Number Checker API — official examples | CheckNumber
 
-This repository documents the CheckNumber Instagram Number Checker API integration contract using facts from the expansion manifest.
+The CheckNumber Instagram Number Checker API processes uploaded files asynchronously. This guide covers Number Checker, Email Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 - Product page: https://checknumber.ai/products/instagram
 - API base URL: `https://api.checknumber.ai`
